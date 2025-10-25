@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorry Brother - Heartfelt Apology</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Hearts Background -->
+        <div class="hearts-container">
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <div class="header">
+                <div class="emoji">😔</div>
+                <h1 class="title">I'm Really Sorry, Brother</h1>
+                <div class="subtitle">Please forgive me for my mistake</div>
+            </div>
+
+            <!-- Apology Card -->
+            <div class="apology-card">
+                <div class="card-content">
+                    <div class="sorry-text">
+                        <p class="main-message">I know I messed up, and I'm truly sorry for what I did. You mean the world to me, and I never want to hurt you.</p>
+                        
+                        <div class="apology-points">
+                            <div class="point">
+                                <i class="fas fa-heart"></i>
+                                <span>I value our brotherhood more than anything</span>
+                            </div>
+                            <div class="point">
+                                <i class="fas fa-handshake"></i>
+                                <span>I promise to be more careful in the future</span>
+                            </div>
+                            <div class="point">
+                                <i class="fas fa-star"></i>
+                                <span>You're the best brother anyone could ask for</span>
+                            </div>
+                        </div>
+
+                        <div class="forgiveness-request">
+                            <p>Can you please find it in your heart to forgive me?</p>
+                            <div class="forgive-buttons">
+                                <button class="forgive-btn yes-btn" onclick="showForgiveness()">
+                                    <i class="fas fa-heart"></i>
+                                    Yes, I forgive you!
+                                </button>
+                                <button class="forgive-btn no-btn" onclick="showMoreApology()">
+                                    <i class="fas fa-sad-tear"></i>
+                                    I need more time
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Elements -->
+            <div class="interactive-section">
+                <div class="hug-button" onclick="sendHug()">
+                    <i class="fas fa-hands"></i>
+                    <span>Send Virtual Hug</span>
+                </div>
+                
+                <div class="love-meter">
+                    <div class="meter-label">Brotherly Love Level</div>
+                    <div class="meter-bar">
+                        <div class="meter-fill" id="loveMeter"></div>
+                    </div>
+                    <div class="meter-text">Loading forgiveness...</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success Message (Hidden initially) -->
+        <div class="success-message" id="successMessage">
+            <div class="success-content">
+                <div class="success-emoji">🎉</div>
+                <h2>Thank you, Brother!</h2>
+                <p>Your forgiveness means everything to me. Let's move forward together! 💙</p>
+                <div class="celebration-hearts">
+                    <div class="celeb-heart">💙</div>
+                    <div class="celeb-heart">💙</div>
+                    <div class="celeb-heart">💙</div>
+                    <div class="celeb-heart">💙</div>
+                    <div class="celeb-heart">💙</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- More Apology Message (Hidden initially) -->
+        <div class="more-apology" id="moreApology">
+            <div class="more-apology-content">
+                <h3>I understand, and I'll wait patiently</h3>
+                <p>Take all the time you need. I'll be here, ready to make things right whenever you're ready.</p>
+                <div class="patience-message">
+                    <i class="fas fa-clock"></i>
+                    <span>I'll wait as long as it takes</span>
+                </div>
+                <button class="close-btn" onclick="closeMoreApology()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
